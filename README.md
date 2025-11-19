@@ -1,4 +1,4 @@
-# Rust Quant CLI
+# Candlestick Pattern Analytic CLI Application 
 
 A Rust CLI application for real-time candlestick pattern detection on cryptocurrency markets using Binance WebSocket streams.
 
