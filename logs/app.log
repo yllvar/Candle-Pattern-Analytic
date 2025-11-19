@@ -1,0 +1,135 @@
+{"timestamp":"2025-11-19T08:40:43.632080Z","level":"INFO","fields":{"message":"🚀 Rust Quant CLI starting..."},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:40:43.632205Z","level":"INFO","fields":{"message":"Monitoring symbols: [\"BTCUSDT\", \"ETHUSDT\", \"SOLUSDT\"]"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:40:43.632221Z","level":"INFO","fields":{"message":"Interval: 4h"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:40:43.632233Z","level":"INFO","fields":{"message":"Signal threshold: 0.75"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:40:43.632367Z","level":"INFO","fields":{"message":"Signal engine started"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:40:43.632379Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:43.632434Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/stream?streams=btcusdt@kline_4h/ethusdt@kline_4h/solusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:43.746005Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:43.746076Z","level":"WARN","fields":{"message":"Reconnecting in 1000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:44.748334Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:44.748552Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/stream?streams=btcusdt@kline_4h/ethusdt@kline_4h/solusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:44.837581Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:44.837687Z","level":"WARN","fields":{"message":"Reconnecting in 2000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:46.839587Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:46.839736Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/stream?streams=btcusdt@kline_4h/ethusdt@kline_4h/solusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:46.929606Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:46.929708Z","level":"WARN","fields":{"message":"Reconnecting in 4000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:50.931312Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:50.931502Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/stream?streams=btcusdt@kline_4h/ethusdt@kline_4h/solusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:51.019312Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:51.019501Z","level":"WARN","fields":{"message":"Reconnecting in 8000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:59.021360Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:59.021638Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/stream?streams=btcusdt@kline_4h/ethusdt@kline_4h/solusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:59.110250Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:40:59.110416Z","level":"WARN","fields":{"message":"Reconnecting in 16000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:41:12.872198Z","level":"INFO","fields":{"message":"Received shutdown signal"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:41:12.872257Z","level":"INFO","fields":{"message":"Shutting down..."},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:41:57.745514Z","level":"INFO","fields":{"message":"🚀 Rust Quant CLI starting..."},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:41:57.745758Z","level":"INFO","fields":{"message":"Monitoring symbols: [\"BTCUSDT\", \"ETHUSDT\", \"SOLUSDT\"]"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:41:57.745780Z","level":"INFO","fields":{"message":"Interval: 4h"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:41:57.745796Z","level":"INFO","fields":{"message":"Signal threshold: 0.75"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:41:57.745950Z","level":"INFO","fields":{"message":"Signal engine started"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:41:57.745960Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:41:57.746003Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/ws/btcusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:41:58.044340Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:41:58.044436Z","level":"WARN","fields":{"message":"Reconnecting in 1000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:41:59.046118Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:41:59.046359Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/ws/btcusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:41:59.143977Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:41:59.144121Z","level":"WARN","fields":{"message":"Reconnecting in 2000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:01.146333Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:01.146490Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/ws/btcusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:01.241298Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:01.241404Z","level":"WARN","fields":{"message":"Reconnecting in 4000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:05.243685Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:05.244173Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/ws/btcusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:05.332185Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:05.332358Z","level":"WARN","fields":{"message":"Reconnecting in 8000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:13.334858Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:13.335109Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/ws/btcusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:13.420873Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:13.420953Z","level":"WARN","fields":{"message":"Reconnecting in 16000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:29.423403Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:29.424685Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/ws/btcusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:29.521630Z","level":"ERROR","fields":{"message":"WebSocket error: Failed to connect to WebSocket"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:29.521799Z","level":"WARN","fields":{"message":"Reconnecting in 30000ms..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:42:38.243567Z","level":"INFO","fields":{"message":"Received shutdown signal"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:42:38.243655Z","level":"INFO","fields":{"message":"Shutting down..."},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:43:03.200825Z","level":"INFO","fields":{"message":"🚀 Rust Quant CLI starting..."},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:43:03.201122Z","level":"INFO","fields":{"message":"Monitoring symbols: [\"BTCUSDT\", \"ETHUSDT\", \"SOLUSDT\"]"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:43:03.201139Z","level":"INFO","fields":{"message":"Interval: 4h"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:43:03.201150Z","level":"INFO","fields":{"message":"Signal threshold: 0.75"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:43:03.201235Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:03.201239Z","level":"INFO","fields":{"message":"Signal engine started"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:43:03.201253Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/ws/btcusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:03.667197Z","level":"INFO","fields":{"message":"WebSocket connected successfully for BTCUSDT (status: 101)"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:03.869700Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:05.870137Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:07.870117Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:09.868341Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:11.938856Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:13.986159Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:15.874763Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:16.021459Z","level":"INFO","fields":{"message":"Received ping, sending pong"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:17.872353Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:19.864763Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:21.870678Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:23.919532Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:25.968174Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:27.911961Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:29.880401Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:31.907363Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:33.881588Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:35.865846Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:36.044945Z","level":"INFO","fields":{"message":"Received ping, sending pong"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:37.865391Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:39.869056Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:41.942424Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:43.882656Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:45.893779Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:43:47.796921Z","level":"INFO","fields":{"message":"Received shutdown signal"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:43:47.797182Z","level":"INFO","fields":{"message":"Shutting down..."},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:54:36.988526Z","level":"INFO","fields":{"message":"🚀 Rust Quant CLI starting..."},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:54:36.988607Z","level":"INFO","fields":{"message":"Monitoring symbols: [\"BTCUSDT\", \"ETHUSDT\", \"SOLUSDT\"]"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:54:36.988620Z","level":"INFO","fields":{"message":"Interval: 4h"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:54:36.988630Z","level":"INFO","fields":{"message":"Signal threshold: 0.75"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:54:36.988715Z","level":"INFO","fields":{"message":"Signal engine started"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:54:36.988720Z","level":"INFO","fields":{"message":"Connecting to Binance WebSocket..."},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:36.988744Z","level":"INFO","fields":{"message":"Connecting to: wss://stream.binance.com:9443/ws/btcusdt@kline_4h"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:37.447686Z","level":"INFO","fields":{"message":"WebSocket connected successfully for BTCUSDT (status: 101)"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:37.922112Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:39.893715Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:41.915175Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:43.963534Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:45.886244Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:47.957820Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:49.869375Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:51.950929Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:53.895673Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:55.872430Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:57.889612Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:59.937564Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:54:59.937781Z","level":"INFO","fields":{"message":"Received ping, sending pong"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:01.877329Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:03.931131Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:05.875437Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:07.868229Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:09.883756Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:11.867490Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:13.871912Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:15.917392Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:17.961167Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:19.869600Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:19.928604Z","level":"INFO","fields":{"message":"Received ping, sending pong"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:21.896941Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:23.903864Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:25.866270Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:27.893068Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:29.873364Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:31.895583Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:33.935430Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:35.874086Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:37.870358Z","level":"WARN","fields":{"message":"Failed to parse message: Candle not yet closed"},"target":"rust_quant_cli::connector"}
+{"timestamp":"2025-11-19T08:55:38.015788Z","level":"INFO","fields":{"message":"Received shutdown signal"},"target":"rust_quant_cli"}
+{"timestamp":"2025-11-19T08:55:38.015844Z","level":"INFO","fields":{"message":"Shutting down..."},"target":"rust_quant_cli"}
