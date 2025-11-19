@@ -1,6 +1,6 @@
 # Rust Quant CLI
 
-A high-performance Rust CLI application for real-time candlestick pattern detection on cryptocurrency markets using Binance WebSocket streams.
+A Rust CLI application for real-time candlestick pattern detection on cryptocurrency markets using Binance WebSocket streams.
 
 ## Features
 
